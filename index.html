@@ -3,8 +3,57 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>LightSide</title>
-<style>body{font:17px/1.5 -apple-system,system-ui,sans-serif;max-width:36rem;margin:4rem auto;padding:0 1rem;color:#1d1d1f;background:#fff}@media(prefers-color-scheme:dark){body{color:#f5f5f7;background:#000}a{color:#2997ff}}</style>
+<meta name="description" content="Ambient light for an Adalight LED strip behind your Mac's display.">
+<style>
+:root{--text:#1d1d1f;--muted:#6e6e73;--bg:#fff;--link:#0066cc;--rule:#d2d2d7;--button:#0071e3;--button-text:#fff}
+@media(prefers-color-scheme:dark){:root{--text:#f5f5f7;--muted:#a1a1a6;--bg:#000;--link:#2997ff;--rule:#424245;--button:#0a84ff}}
+body{font:17px/1.55 -apple-system,system-ui,sans-serif;max-width:40rem;margin:3rem auto;padding:0 16px;color:var(--text);background:var(--bg)}
+a{color:var(--link)}h1{font-size:2.4rem;margin-bottom:.25rem}h2{font-size:1.2rem;margin-top:2rem}
+.lead{font-size:1.2rem;color:var(--muted);margin-top:0}
+.download{display:inline-block;margin:1rem 0 .25rem;padding:.6rem 1.2rem;border-radius:980px;background:var(--button);color:var(--button-text);text-decoration:none;font-weight:600}
+.muted{color:var(--muted)}li{margin:.3rem 0}hr{border:0;border-top:1px solid var(--rule);margin:2.5rem 0 1rem}
+</style>
 <h1>LightSide</h1>
-<p>Ambient light for an Adalight LED strip behind your Mac's display.</p>
-<p><a href="https://github.com/piotrszefler/lightside-releases/releases/latest">Download the latest version</a></p>
+<p class="lead">Ambient light for an Adalight LED strip behind your Mac's display.</p>
+<a class="download" href="https://github.com/piotrszefler/lightside-releases/releases/latest">Download LightSide</a>
+<p class="muted">Free · macOS 14 Sonoma or later · Apple Silicon and Intel</p>
+
+<h2>What it does</h2>
+<ul>
+  <li><strong>Colors:</strong> paint the strip LED by LED or side by side, let the colors turn slowly
+    around the screen or play a quiet effect, and keep them as presets you can bring back with a click
+    or a keyboard shortcut. Ready-made scenes such as Campfire, Lake or Northern Lights are a starting point.</li>
+  <li><strong>Screen:</strong> each LED follows the edge of the screen next to it.</li>
+  <li><strong>Layout and calibration</strong> match the strip to your monitor, and its colors to the screen's.</li>
+  <li><strong>Firmware:</strong> LightSide can install its own firmware on the strip's board, so the strip
+    keeps its light while the Mac sleeps or is unplugged. The original firmware is backed up first and can be put back.
+    The firmware is open source: its code, and the Arduino core it is built with, come with
+    <a href="https://github.com/piotrszefler/lightside-releases/releases">every release</a>.</li>
+</ul>
+
+<h2>What you need</h2>
+<ul>
+  <li>An Adalight LED kit: WS2812B LEDs driven by an Arduino-compatible board over USB at 115200 baud,
+    such as the common CH340 boards sold with screen backlight kits.</li>
+  <li>Installing LightSide's firmware needs an ATmega328P board with the Optiboot bootloader (Arduino Nano or compatible).</li>
+  <li>Quit Prismatik or any other app that uses the strip: only one app can open its port.</li>
+</ul>
+
+<h2>Installing</h2>
+<p>LightSide is signed, but not notarized by Apple, so macOS asks once before it opens it:</p>
+<ol>
+  <li>Open the downloaded <code>.dmg</code> and drag LightSide to Applications.</li>
+  <li>Open LightSide. macOS says it can't check it for malicious software: click <em>Done</em>.</li>
+  <li>Open System Settings → Privacy &amp; Security, scroll down to <em>Security</em>, and click
+    <em>Open Anyway</em> next to LightSide. Confirm with your password or Touch ID.</li>
+  <li>LightSide appears in the menu bar. For Screen mode, allow Screen Recording when macOS asks.</li>
+</ol>
+<p>This is needed only once. Later versions install themselves from the app (Settings → General → Updates).</p>
+
+<h2>Privacy</h2>
+<p>LightSide asks before it sends anonymous usage data, and sends nothing if you say no.
+Read the <a href="privacy.html">privacy policy</a>.</p>
+
+<hr>
+<p class="muted">Questions or problems: <a href="https://github.com/piotrszefler/lightside-releases/issues">open an issue</a>.</p>
 </html>

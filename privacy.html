@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LightSide Privacy Policy</title>
+<style>
+:root{--text:#1d1d1f;--muted:#6e6e73;--bg:#fff;--link:#0066cc;--rule:#d2d2d7}
+@media(prefers-color-scheme:dark){:root{--text:#f5f5f7;--muted:#a1a1a6;--bg:#000;--link:#2997ff;--rule:#424245}}
+body{font:17px/1.55 -apple-system,system-ui,sans-serif;max-width:40rem;margin:3rem auto;padding:0 16px;color:var(--text);background:var(--bg)}
+a{color:var(--link)}h1{font-size:2rem;margin-bottom:.25rem}h2{font-size:1.2rem;margin-top:2rem}
+.muted{color:var(--muted)}li{margin:.25rem 0}hr{border:0;border-top:1px solid var(--rule);margin:2.5rem 0 1rem}
+</style>
+<h1>Privacy Policy</h1>
+<p class="muted">LightSide for macOS · last updated 2 December 2026</p>
+
+<p>LightSide runs on your Mac and talks to your LED strip over USB. It has no account and doesn't
+collect anything about you. If you allow it, it sends anonymous usage data, so I can see which
+features are used and where setup goes wrong.</p>
+
+<h2>Anonymous usage data, only if you allow it</h2>
+<p>When LightSide starts for the first time it asks: <em>Help improve LightSide?</em> Nothing is sent
+until you answer, and nothing at all if you choose <em>Don't Share</em>. You can change your answer
+any time in Settings → General → Privacy.</p>
+<p>If you choose <em>Share Anonymous Data</em>, LightSide sends:</p>
+<ul>
+  <li><strong>How it is set up</strong>, at launch and once a day: Colors, Screen or Off; the effect kind;
+    the number of LEDs and strip segments; the firmware on the board; standby settings; the menu bar
+    icon style; how many presets, shortcuts and displays you have; whether it starts at login.</li>
+  <li><strong>Which features you use:</strong> switching between Colors, Screen and Off; picking an effect;
+    applying a built-in scene (by its name) or one of your presets (without its name); saving a preset;
+    using a shortcut; opening a settings page.</li>
+  <li><strong>Setup and problems:</strong> the strip connecting; installing or restoring firmware and the
+    step that failed, if one did; a problem shown in the menu, as a short code such as
+    <code>strip.busy</code>, once per session.</li>
+  <li><strong>About the app and the Mac,</strong> added by the analytics library: the app version, macOS
+    version, Mac model, language and region, screen size and accessibility settings such as Reduce Motion.</li>
+</ul>
+<p>Each copy of LightSide draws a random number when it first sends data. It is hashed (SHA-256) on
+your Mac before it leaves, so the data can count how many copies are in use without telling who uses them.</p>
+<p><strong>Never sent:</strong> your preset names, your colors, the names of your displays, serial port
+paths or serial numbers, your name, e-mail or anything else that identifies you.</p>
+
+<h2>Who receives it</h2>
+<p>The data goes to <a href="https://telemetrydeck.com">TelemetryDeck</a> (TelemetryDeck GmbH, Germany),
+an analytics service built for anonymous app data. I only see totals and charts there, not individual
+people.</p>
+
+<h2>Updates</h2>
+<p>LightSide checks for updates with <a href="https://sparkle-project.org">Sparkle</a> by downloading a
+small file from GitHub Pages, about once a day unless you turn it off in Settings → General. It sends
+no information about your Mac with that request; GitHub sees the request itself, as with any web page
+(<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>).</p>
+
+<h2>What stays on your Mac</h2>
+<p>Your settings, presets and colors are stored on your Mac only. Before LightSide installs its
+firmware it saves a copy of the board's original firmware in
+<code>~/Library/Application Support/LightSide</code>, so it can be put back.</p>
+
+<h2>Questions</h2>
+<p>LightSide is made by Piotr Szefler. For questions about this policy, open an issue at
+<a href="https://github.com/piotrszefler/lightside-releases/issues">github.com/piotrszefler/lightside-releases</a>.</p>
+
+<hr>
+<p class="muted"><a href="./">LightSide</a></p>
+</html>
